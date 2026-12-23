@@ -2,7 +2,7 @@
 
 A responsive **User Pagination App** built using **React.js** and **Vite**. The application fetches user data from an API and displays it in clean, modern cards with pagination support, allowing users to browse users efficiently.
 
----
+--- 
 
 ## 🚀 Features  
 
