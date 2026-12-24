@@ -10,7 +10,7 @@ A responsive **User Pagination App** built using **React.js** and **Vite**. The 
 - 📄 Pagination for smooth navigation        
 - 🌐 Fetches data from a REST API            
 - ⚡ Built with React Hooks          
-- 🎨 Modern responsive UI         
+- 🎨 Modern responsive UI          
 - 📱 Mobile-friendly design                 
 - 🔄 Loading and error handling        
     
