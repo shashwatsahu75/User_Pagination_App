@@ -17,7 +17,7 @@ A responsive **User Pagination App** built using **React.js** and **Vite**. The 
 ---     
           
 
-## 🛠 Tech Stack
+## 🛠 Tech Stack 
 
 - React.js
 - Vite
